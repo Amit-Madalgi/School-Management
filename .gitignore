@@ -1,0 +1,12 @@
+# Dependency directory (This folder is huge, don't upload it!)
+node_modules/
+
+# Local environment variables (Contains your DB password)
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Log files
+npm-debug.log*
